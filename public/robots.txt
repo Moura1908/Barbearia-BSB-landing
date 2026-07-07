@@ -1,0 +1,5 @@
+# TODO: atualizar a URL abaixo quando o domínio final for definido (escopo §14).
+User-agent: *
+Allow: /
+
+Sitemap: https://abarbeariabsb.vercel.app/sitemap.xml

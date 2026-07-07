@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+/* ---- Fontes self-hosted (subset "latin" — cobre acentuação do português) ---- */
+@import "@fontsource/fraunces/latin-400.css";
+@import "@fontsource/fraunces/latin-500.css";
+@import "@fontsource/fraunces/latin-600.css";
+@import "@fontsource/fraunces/latin-700.css";
+@import "@fontsource/fraunces/latin-900.css";
+@import "@fontsource/fraunces/latin-600-italic.css";
+@import "@fontsource/jetbrains-mono/latin-400.css";
+@import "@fontsource/jetbrains-mono/latin-500.css";
+
+/* General Sans (Fontshare) — arquivos em /public/fonts */
+@font-face {
+  font-family: "General Sans";
+  src: url("/fonts/GeneralSans-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "General Sans";
+  src: url("/fonts/GeneralSans-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "General Sans";
+  src: url("/fonts/GeneralSans-Semibold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ---- Design tokens (espaço real de A Barbearia) ---- */
+@theme {
+  --color-carvao: #1a1b1d;
+  --color-grafite: #2a2c2e;
+  --color-verde-cerrado: #1e3a30;
+  --color-verde-claro: #2f5e4b;
+  --color-couro: #8a5433;
+  --color-travertino: #e6dccb;
+  --color-luz: #f3ecdd;
+  --color-fumaca: #8c8c88;
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "General Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --radius-capsule: 999px;
+}
+
+/* ---- Base ---- */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    background-color: var(--color-carvao);
+    color: var(--color-luz);
+    font-family: var(--font-sans);
+    font-weight: 400;
+  }
+  ::selection {
+    background-color: var(--color-verde-claro);
+    color: var(--color-luz);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-couro);
+    outline-offset: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,31 @@
+// GA4 — carregado apenas se VITE_GA_MEASUREMENT_ID estiver configurado
+// (Vercel → Project Settings → Environment Variables). Sem ID, não faz nada.
+
+declare global {
+  interface Window {
+    dataLayer: unknown[];
+  }
+}
+
+export function initAnalytics() {
+  const id = import.meta.env.VITE_GA_MEASUREMENT_ID;
+  if (!id) return;
+
+  const script = document.createElement("script");
+  script.async = true;
+  script.src = `https://www.googletagmanager.com/gtag/js?id=${id}`;
+  document.head.appendChild(script);
+
+  window.dataLayer = window.dataLayer || [];
+  function gtag(...args: unknown[]) {
+    window.dataLayer.push(args);
+  }
+  gtag("js", new Date());
+  gtag("config", id);
+}
+
+export function trackCtaClick(label: string) {
+  const id = import.meta.env.VITE_GA_MEASUREMENT_ID;
+  if (!id || !window.dataLayer) return;
+  window.dataLayer.push({ event: "cta_click", cta_label: label });
+}

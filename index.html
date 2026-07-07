@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/media/logobarb.png" />
+    <link rel="apple-touch-icon" href="/media/logobarb.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1A1B1D" />
+
+    <title>A Barbearia · Guará II, Brasília — Corte, barba e cuidado com padrão</title>
+    <meta
+      name="description"
+      content="Barbearia no Guará II, Brasília. Corte, barba e barboterapia com nota 5,0 no Google. Agende pelo WhatsApp em segundos — QE 30, Loja 05, ao lado do Bio Mundo."
+    />
+    <!-- TODO: atualizar para o domínio final (escopo §14) -->
+    <link rel="canonical" href="https://abarbeariabsb.vercel.app/" />
+
+    <!-- Preload de assets críticos do LCP (hero) -->
+    <link rel="preload" as="image" href="/media/hero.webp" fetchpriority="high" />
+    <link rel="preload" as="font" href="/fonts/GeneralSans-Regular.woff2" type="font/woff2" crossorigin />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="A Barbearia BSB" />
+    <meta property="og:title" content="A Barbearia · Guará II, Brasília" />
+    <meta
+      property="og:description"
+      content="Corte, barba e cuidado com padrão de barbearia grande. Nota 5,0 no Google. Agende pelo WhatsApp."
+    />
+    <meta property="og:image" content="/media/og-image.jpg" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- JSON-LD LocalBusiness (dados reais do escopo) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "HairSalon",
+        "name": "A Barbearia",
+        "image": "/media/barb3.jpg",
+        "priceRange": "R$30–R$220",
+        "telephone": "+5561995774606",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "QE 30, Loja 05, Guará II",
+          "addressLocality": "Brasília",
+          "addressRegion": "DF",
+          "postalCode": "71065-180",
+          "addressCountry": "BR"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5.0",
+          "reviewCount": "51"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "09:00",
+            "closes": "19:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "18:00"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
