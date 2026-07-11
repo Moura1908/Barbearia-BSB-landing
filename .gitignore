@@ -16,3 +16,6 @@ vite.config.ts.timestamp-*
 # Tool-local caches (não fazem parte do projeto)
 .claude
 .impeccable
+.agents
+marketingskills
+skills-lock.json
