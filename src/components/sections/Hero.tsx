@@ -60,9 +60,8 @@ export default function Hero() {
             className="mt-5 max-w-xl font-display text-[2.6rem] font-semibold leading-[1.04]
                        tracking-[-0.01em] text-luz sm:text-6xl"
           >
-            Seu corte, sem
-            <br className="hidden sm:block" /> pressa de fazer{" "}
-            <span className="italic text-travertino">rápido</span>.
+            O corte que parece <span className="italic text-travertino">caro</span> porque
+            é bem cuidado.
           </motion.h1>
 
           <motion.div variants={item} className="mt-6">
@@ -73,8 +72,8 @@ export default function Hero() {
             variants={item}
             className="mt-6 max-w-md text-[1.05rem] leading-relaxed text-luz/70"
           >
-            No Guará, o cuidado de uma barbearia grande — ambiente que parece caro
-            porque é bem cuidado, a um WhatsApp de distância.
+            No Guará II, o padrão de uma barbearia grande — a um WhatsApp de
+            distância.
           </motion.p>
 
           {/* Selo de prova social */}

@@ -36,9 +36,8 @@ export default function About() {
             Não é só corte. É um ritual de cuidado.
           </h2>
           <p className="mt-5 max-w-md text-[1.05rem] leading-relaxed text-carvao/70">
-            Num ambiente que parece caro porque é bem cuidado — no Guará II,
-            perto de você. Chega tenso do dia corrido, sai com a cabeça no
-            lugar e o visual renovado.
+            No Guará II, perto de você. Chega tenso do dia corrido, sai com a
+            cabeça no lugar e o visual renovado.
           </p>
 
           <div className="mt-10 space-y-6">
