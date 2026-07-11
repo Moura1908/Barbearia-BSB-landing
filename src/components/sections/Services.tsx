@@ -22,16 +22,16 @@ function ServiceRow({ service }: { service: Service }) {
         <p className="truncate text-[0.98rem] text-luz/90 group-hover:text-luz">
           {service.name}
         </p>
-        <p className="mt-0.5 font-mono text-xs text-fumaca">{service.duration}</p>
+        <div className="mt-0.5 flex items-center gap-2">
+          <p className="font-mono text-xs text-fumaca">{service.duration}</p>
+          {service.note && (
+            <span className="rounded-capsule bg-verde-cerrado/50 px-2 py-0.5 font-mono text-[0.6rem] uppercase tracking-wide text-luz/90 sm:px-2.5 sm:py-1 sm:text-[0.65rem]">
+              {service.note}
+            </span>
+          )}
+        </div>
       </div>
-      <div className="flex shrink-0 items-center gap-3">
-        {service.note && (
-          <span className="hidden rounded-capsule bg-verde-cerrado/50 px-2.5 py-1 font-mono text-[0.65rem] uppercase tracking-wide text-luz/90 sm:inline">
-            {service.note}
-          </span>
-        )}
-        <span className="font-mono text-[0.95rem] text-luz">{service.price}</span>
-      </div>
+      <span className="shrink-0 font-mono text-[0.95rem] text-luz">{service.price}</span>
     </a>
   );
 }

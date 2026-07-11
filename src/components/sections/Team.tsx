@@ -13,11 +13,8 @@ export default function Team() {
           variants={fadeUp}
           className="text-center"
         >
-          <span className="font-mono text-xs uppercase tracking-[0.22em] text-verde-cerrado">
+          <h2 className="mx-auto max-w-lg font-display text-4xl font-semibold tracking-[-0.01em] sm:text-5xl">
             Quem cuida de você
-          </span>
-          <h2 className="mx-auto mt-4 max-w-lg font-display text-4xl font-semibold tracking-[-0.01em] sm:text-5xl">
-            Um nome, não "nossa equipe"
           </h2>
         </motion.div>
 

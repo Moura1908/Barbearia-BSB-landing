@@ -42,7 +42,7 @@ export default function ExperienceVideo() {
           whileInView="show"
           viewport={viewportOnce}
           variants={fadeUp}
-          className="relative mx-auto mt-12 aspect-video max-w-3xl overflow-hidden rounded-3xl
+          className="relative mx-auto mt-12 aspect-[9/16] w-full max-w-[380px] overflow-hidden rounded-3xl
                      border border-luz/10 bg-carvao shadow-[0_30px_70px_-25px_rgba(0,0,0,0.6)]"
         >
           <video

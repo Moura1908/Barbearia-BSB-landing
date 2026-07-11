@@ -1,10 +1,12 @@
 import { BUSINESS } from "../../lib/constants";
 
+const weekdayHours = BUSINESS.hours.find((h) => h.days === "Seg — Sex")!.time;
+
 const ITEMS = [
   { value: BUSINESS.rating.value + "★", label: "no Google" },
   { value: BUSINESS.rating.count + "", label: "avaliações" },
-  { value: "Guará II", label: "ao lado do Bio Mundo" },
-  { value: "Seg–Sáb", label: "9h às 19h" },
+  { value: "Guará II", label: BUSINESS.addressRef },
+  { value: "Seg–Sex", label: weekdayHours },
 ];
 
 export default function TrustBar() {

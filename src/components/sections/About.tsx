@@ -43,7 +43,8 @@ export default function About() {
 
           <div className="mt-10 space-y-6">
             {PILLARS.map((p) => (
-              <div key={p.label} className="flex gap-4 border-l-2 border-couro/40 pl-4">
+              <div key={p.label} className="flex gap-4">
+                <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-couro" aria-hidden="true" />
                 <div>
                   <p className="font-display text-lg font-semibold text-verde-cerrado">
                     {p.label}

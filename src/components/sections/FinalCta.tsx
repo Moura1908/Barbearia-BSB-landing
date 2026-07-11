@@ -10,8 +10,10 @@ export default function FinalCta() {
     <section className="relative overflow-hidden bg-carvao py-24 sm:py-32">
       <div className="pointer-events-none absolute inset-0">
         <img
-          src="/media/barb3.jpg"
+          src="/media/barb3.webp"
           alt=""
+          loading="lazy"
+          decoding="async"
           className="h-full w-full object-cover opacity-[0.15]"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-carvao via-carvao/95 to-carvao/70" />

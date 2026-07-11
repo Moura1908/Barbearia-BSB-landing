@@ -66,7 +66,7 @@ export default function Faq() {
                       transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
                       className="overflow-hidden"
                     >
-                      <p className="pb-5 text-[0.98rem] leading-relaxed text-carvao/65">
+                      <p className="max-w-xl pb-5 text-[0.98rem] leading-relaxed text-carvao/65">
                         {item.answer}
                       </p>
                     </motion.div>

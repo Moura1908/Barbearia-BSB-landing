@@ -37,7 +37,7 @@ export default function Location() {
               href={MAPS_LINK_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 text-sm font-medium text-couro underline decoration-couro/40 underline-offset-4 transition-colors hover:text-luz"
+              className="inline-flex items-center gap-2 text-sm font-medium text-luz/90 underline decoration-couro underline-offset-4 transition-colors hover:text-luz"
             >
               Ver rota no Google Maps →
             </a>

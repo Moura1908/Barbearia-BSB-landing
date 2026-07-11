@@ -39,10 +39,7 @@ export default function Gallery() {
           variants={fadeUp}
           className="max-w-lg"
         >
-          <span className="font-mono text-xs uppercase tracking-[0.22em] text-couro">
-            Galeria
-          </span>
-          <h2 className="mt-4 font-display text-4xl font-semibold tracking-[-0.01em] text-luz sm:text-5xl">
+          <h2 className="font-display text-4xl font-semibold tracking-[-0.01em] text-luz sm:text-5xl">
             O resultado, no ambiente onde acontece
           </h2>
         </motion.div>
