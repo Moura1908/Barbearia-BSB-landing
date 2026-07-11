@@ -2,6 +2,7 @@ import { MotionConfig } from "framer-motion";
 import Navbar from "./components/layout/Navbar";
 import Footer from "./components/layout/Footer";
 import WhatsAppFloat from "./components/layout/WhatsAppFloat";
+import WhatsAppToast from "./components/ui/WhatsAppToast";
 import Hero from "./components/sections/Hero";
 import TrustBar from "./components/sections/TrustBar";
 import About from "./components/sections/About";
@@ -33,6 +34,7 @@ export default function App() {
       </main>
       <Footer />
       <WhatsAppFloat />
+      <WhatsAppToast />
     </MotionConfig>
   );
 }

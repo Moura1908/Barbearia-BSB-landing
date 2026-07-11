@@ -3,10 +3,19 @@ import { CATEGORIES, ANCHOR_SERVICE, type Service } from "../../data/services";
 import { buildWhatsAppUrl } from "../../lib/constants";
 import { WhatsAppIcon } from "../ui/icons";
 import { fadeUp, staggerContainer, viewportOnce } from "../../lib/motion";
-import { trackCtaClick } from "../../lib/analytics";
+import { trackCtaClick, notifyWhatsAppOpening } from "../../lib/analytics";
 
 function serviceMessage(name: string) {
   return `Olá! Quero agendar: ${name}.`;
+}
+
+function serviceSlug(name: string) {
+  return name
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "_")
+    .replace(/^_|_$/g, "");
 }
 
 function ServiceRow({ service }: { service: Service }) {
@@ -15,6 +24,10 @@ function ServiceRow({ service }: { service: Service }) {
       href={buildWhatsAppUrl(serviceMessage(service.name))}
       target="_blank"
       rel="noopener noreferrer"
+      onClick={() => {
+        trackCtaClick(`service_${serviceSlug(service.name)}`);
+        notifyWhatsAppOpening();
+      }}
       className="group flex items-center justify-between gap-4 border-b border-luz/8 py-4
                  transition-colors hover:border-couro/40"
     >
@@ -83,7 +96,10 @@ export default function Services() {
               href={buildWhatsAppUrl(serviceMessage(ANCHOR_SERVICE.name))}
               target="_blank"
               rel="noopener noreferrer"
-              onClick={() => trackCtaClick("services_anchor_combo")}
+              onClick={() => {
+                trackCtaClick("services_anchor_combo");
+                notifyWhatsAppOpening();
+              }}
               className="inline-flex items-center gap-2.5 rounded-capsule bg-luz px-6 py-3.5
                          text-[0.95rem] font-medium text-verde-cerrado transition-transform
                          hover:-translate-y-0.5"

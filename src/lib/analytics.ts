@@ -29,3 +29,12 @@ export function trackCtaClick(label: string) {
   if (!id || !window.dataLayer) return;
   window.dataLayer.push({ event: "cta_click", cta_label: label });
 }
+
+// Evento local (independente do GA4) que dispara o toast "Abrindo o WhatsApp..."
+// — ver WhatsAppToast.tsx. Como os links usam target="_blank", a página de
+// origem não dá nenhum sinal de que o clique funcionou; isso cobre a lacuna.
+export const WHATSAPP_OPEN_EVENT = "whatsapp-cta-click";
+
+export function notifyWhatsAppOpening() {
+  window.dispatchEvent(new Event(WHATSAPP_OPEN_EVENT));
+}

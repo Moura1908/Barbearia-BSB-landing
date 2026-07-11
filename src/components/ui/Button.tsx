@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { trackCtaClick } from "../../lib/analytics";
+import { trackCtaClick, notifyWhatsAppOpening } from "../../lib/analytics";
 
 type Variant = "primary" | "ghost";
 
@@ -42,7 +42,10 @@ export default function Button({
     <a
       href={href}
       className={`${base} ${variants[variant]} ${className}`}
-      onClick={trackLabel ? () => trackCtaClick(trackLabel) : undefined}
+      onClick={() => {
+        if (trackLabel) trackCtaClick(trackLabel);
+        if (href.includes("wa.me")) notifyWhatsAppOpening();
+      }}
       {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
       {...rest}
     >
