@@ -1,9 +1,10 @@
 # A Barbearia BSB
 
-Landing page de página única para **A Barbearia**, no Guará II (Brasília). Site de marketing, não um produto — a página existe para converter tráfego (bio do Instagram, Google, indicação) em agendamento via WhatsApp.
+Página da A Barbearia no Guará II, em Brasília. Clientes consultam cortes, preços e horários e seguem para agendamento pelo WhatsApp ou Trinks.
 
-**[Ver DESIGN.md](./DESIGN.md)** — sistema de design completo (cor, tipografia, motion, componentes).
-**[Ver PRODUCT.md](./PRODUCT.md)** — persona, proposta de valor, princípios de produto.
+**[Ver o site](https://barbearia-bsb.vercel.app/)** · [Sistema visual](DESIGN.md) · [Decisões de produto](PRODUCT.md)
+
+<img src="docs/barbearia-mobile.png" width="320" alt="Página de A Barbearia no celular com os botões Agendar no WhatsApp e Agendar online">
 
 ## Stack
 
@@ -18,7 +19,7 @@ Sem backend, sem roteador — é uma SPA de uma página só. Os dois CTAs (Whats
 ## Rodando localmente
 
 ```bash
-npm install
+npm ci
 npm run dev       # http://localhost:5173
 ```
 
@@ -27,7 +28,7 @@ npm run build     # type-check (tsc -b) + build de produção em dist/
 npm run preview   # serve o build de produção localmente
 ```
 
-Requer Node 18+.
+O build foi verificado com Node.js 22 e npm 10.
 
 ## Variáveis de ambiente
 
@@ -54,7 +55,7 @@ src/
 └── App.tsx             # composição das seções, nesta ordem
 ```
 
-Conteúdo (`src/data/*.ts`) fica separado da apresentação — para atualizar preço, horário ou equipe, não é preciso mexer em componente.
+Edite os preços no [catálogo de serviços](src/data/services.ts), os perfis em [equipe](src/data/team.ts) e os horários e links em [constantes](src/lib/constants.ts).
 
 `src/lib/constants.ts` é a fonte única de verdade para dados do negócio (endereço, horário, WhatsApp, links). Qualquer seção que precisa desses dados importa de lá — nunca hardcoda de novo.
 
